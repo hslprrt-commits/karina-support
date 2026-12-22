@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Karina Support - مركز الدعم والتواصل الرسمي.">
+  <title>Karina Support | مركز الدعم</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Karina Support"><span class="brand-mark">K</span><span>Karina <small>SUPPORT</small></span></a>
+    <nav><a href="#services">الخدمات</a><a href="#contact">التواصل</a><a href="privacy.html">الخصوصية</a></nav>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow"><span></span> مركز الدعم الرسمي</div>
+      <h1>شلون نكدر <em>نساعدك؟</em></h1>
+      <p>مركز Karina Support للتواصل، المساعدة، وإرسال طلبات مراجعة الحسابات.</p>
+      <a class="primary" href="#services">استعرض خدمات الدعم <b>←</b></a>
+      <div class="hero-line"></div>
+      <div class="hero-meta"><span>SUPPORT CENTER</span><span>EST. 2026</span></div>
+    </section>
+    <section class="section" id="services">
+      <div class="section-head"><div><div class="eyebrow">خدماتنا</div><h2>اختر نوع المساعدة</h2></div><span class="section-index">01 / 03</span></div>
+      <div class="cards">
+        <article class="card"><div class="card-icon">01</div><h3>الدعم الفني</h3><p>أرسل استفسارك أو بلّغ عن مشكلة تواجهك بخدمات Karina.</p><a href="#contact" data-topic="دعم فني">إرسال طلب <b>↗</b></a></article>
+        <article class="card"><div class="card-icon">02</div><h3>طلب توثيق</h3><p>قدّم طلب مراجعة ملكية الحساب أو بياناته. التقديم لا يضمن قبول التوثيق.</p><a href="#contact" data-topic="طلب توثيق حساب">تقديم طلب <b>↗</b></a></article>
+        <article class="card"><div class="card-icon">03</div><h3>التواصل العام</h3><p>للاقتراحات والأسئلة والتعاون والاستفسارات العامة.</p><a href="#contact" data-topic="تواصل عام">تواصل ويانا <b>↗</b></a></article>
+      </div>
+    </section>
+    <section class="contact section" id="contact">
+      <div class="contact-copy"><div class="eyebrow">تواصل مباشر</div><h2>خلّينا نسمع منك.</h2><p>املأ التفاصيل، وبعدها راح يفتح تطبيق البريد عندك برسالة جاهزة للإرسال.</p><div class="email-box"><span>البريد الرسمي</span><a href="mailto:karina.ai.support@gmail.com">karina.ai.support@gmail.com</a></div></div>
+      <form id="support-form" class="form">
+        <label>نوع الطلب<select id="topic"><option>دعم فني</option><option>طلب توثيق حساب</option><option>تواصل عام</option></select></label>
+        <label>اسمك<input id="name" maxlength="80" required placeholder="اكتب اسمك"></label>
+        <label>البريد الإلكتروني<input id="email" type="email" maxlength="120" required placeholder="name@example.com"></label>
+        <label>التفاصيل<textarea id="message" rows="5" maxlength="2000" required placeholder="اشرح طلبك باختصار..."></textarea></label>
+        <button type="submit">إنشاء رسالة البريد <span>↗</span></button>
+        <p class="form-note">لا ترسل كلمة مرورك أو رموز التحقق أو معلومات حساسة.</p>
+        <p id="status" class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">K</span><span>Karina <small>SUPPORT</small></span></a><span>© 2026 Karina Support</span><div><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">شروط الاستخدام</a></div></footer>
+  <script src="script.js"></script>
+</body></html>
